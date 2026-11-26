@@ -14,3 +14,8 @@
 聊天记录/
 deployment/
 vendor/
+
+# 大二进制分发包不进 git（用 GitHub Releases 分发）
+packages/01-product-visuals/*.zip
+packages/02-listing-assistant/*.rar
+packages/02-listing-assistant/*.zip
